@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Galerinya Fany</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sofia&family=Sora&display=swap" rel="stylesheet">
+    <style>
+        /* CSS TETAP SAMA SEPERTI KODEMU SEBELUMNYA */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Sora', sans-serif;
+            background-color: #FEF6F1;
+            color: #8A4F4E;
+            overflow-x: hidden;
+        }
+
+        nav {
+            background-color: #FBCDCC;
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 75px;
+        }
+        .logo { font-family: 'Sofia', cursive; font-size: 32px; color: #8A4F4E; }
+        .menu a { 
+            text-decoration: none; 
+            color: #8A4F4E; 
+            margin-left: 40px; /* Jarak antar tulisan dikunci di 40px */
+            font-size: 20px;
+            font-family: 'Sora', sans-serif; /* Pastikan pakai Sora agar rapi */
+            font-weight: 400; /* Ketebalan normal (bukan bold) agar elegan */
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .active-link { 
+            border-bottom: 2px solid #8A4F4E; 
+            padding-bottom: 5px;
+            font-weight: 600; /* Sedikit lebih tebal hanya untuk yang sedang dibuka */
+        }
+
+        .header-container { text-align: center; margin-top: 50px; }
+        
+        /* INI KUNCI BIAR FONTNYA SAMA SEMUA */
+        h2 { 
+            font-family: 'Sofia', cursive; 
+            font-size: 36px; /* Ukuran yang sama dengan About Us */
+            font-weight: 400;
+            margin: 0;
+            text-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+        .line { 
+            width: 150px; 
+            height: 2px; 
+            background-color: #AC7B6E; 
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.25);
+        }
+        
+        .sub-header { font-size: 24px; margin-top: 15px; margin-bottom: 50px; }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+            padding: 0 10% 100px;
+        }
+
+        .product-item {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            background: #f8c0c0;
+            border-radius: 2px;
+            box-shadow: 0px 4px 50px 5px #AC7B6E;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .product-item:hover { transform: scale(1.05); }
+        .product-item img { width: 100%; height: 100%; object-fit: cover; }
+
+        .flower-divider { width: 100vw; height: auto; display: block; margin-top: 50px; }
+        
+        footer {
+            background: #AC7B6E;
+            padding: 40px 0;
+            text-align: center;
+            width: 100vw;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Galerinya Fany</div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="aboutus.html">About</a>
+            <a href="producr.html" class="active-link">Product</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="header-container">
+        <div class="section-header">
+            <div class="line"></div>
+            <h2>Our Products</h2>
+            <div class="line"></div>
+        </div>
+        <p class="sub-header">Discover our cute handmade creations 💕</p>
+    </div>
+
+    <div class="product-grid">
+        <div class="product-item"><img src="gambar1.png" alt="Produk 1"></div>
+        <div class="product-item"><img src="gambar2.png" alt="Produk 2"></div>
+        <div class="product-item"><img src="gambar3.png" alt="Produk 3"></div>
+        <div class="product-item"><img src="gambar4.png" alt="Produk 4"></div>
+        <div class="product-item"><img src="gambar5.png" alt="Produk 5"></div>
+        <div class="product-item"><img src="gambar6.png" alt="Produk 6"></div>
+        <div class="product-item"><img src="gambar7.png" alt="Produk 7"></div>
+        <div class="product-item"><img src="gambar8.png" alt="Produk 8"></div>
+        <div class="product-item"><img src="gambar9.png" alt="Produk 9"></div>
+    </div>
+
+    <img src="footer.png" class="flower-divider" alt="">
+
+    <footer>
+        <div class="section-header" style="margin-top: 0; margin-bottom: 20px;">
+            <div class="line" style="background-color: #FEECEC;"></div>
+            <h2 style="color: #FEECEC;">Contact Us</h2>
+            <div class="line" style="background-color: #FEECEC;"></div>
+        </div>
+        
+        <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
+            <a href="https://instagram.com/galerinyafany" target="_blank" style="text-decoration: none;"><img src="ig.png" width="40"></a>
+            <div style="width: 1px; height: 30px; background-color: white;"></div>
+            <a href="https://wa.me/+6283115875068" target="_blank" style="text-decoration: none;"><img src="wa.png" width="40"></a>
+        </div>
+    </footer>
+
+</body>
+</html>
