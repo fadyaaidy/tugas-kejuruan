@@ -86,14 +86,93 @@
         .product-item:hover { transform: scale(1.05); }
         .product-item img { width: 100%; height: 100%; object-fit: cover; }
 
-        .flower-divider { width: 100vw; height: auto; display: block; margin-top: 50px; }
+        .flower-divider { width: 100%; height: auto; display: block; margin-top: 50px; }
         
         footer {
             background: #AC7B6E;
             padding: 40px 0;
             text-align: center;
-            width: 100vw;
+            width: 100%;
         }
+        @media screen and (max-width: 768px) {
+
+        nav {
+            flex-direction: column;
+            padding: 15px 5%;
+            gap: 10px;
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .menu a {
+            margin-left: 0;
+            font-size: 16px;
+        }
+
+        h1 {
+            font-size: 36px !important;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 32px !important;
+            text-align: center;
+        }
+
+        p {
+            font-size: 16px !important;
+        }
+
+        .hero {
+            flex-direction: column;
+            text-align: center;
+            padding: 40px 5%;
+        }
+
+        .hero img {
+            width: 100% !important;
+            max-width: 350px;
+            margin-top: 20px !important;
+        }
+
+        .hero-text {
+            max-width: 100%;
+        }
+
+        .section {
+            padding: 60px 5%;
+        }
+
+        .section-header {
+            gap: 10px;
+        }
+
+        .line {
+            max-width: 60px;
+        }
+
+        .product-grid {
+            grid-template-columns: 1fr !important;
+            gap: 25px;
+            padding: 0 5% 60px !important;
+        }
+
+        .profile-img,
+        .image-section img,
+        img[alt="Foto Profil"] {
+            width: 250px !important;
+            margin-bottom: -50px !important;
+        }
+
+        footer {
+            padding: 30px 5%;
+        }
+    }
     </style>
 </head>
 <body>
